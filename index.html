@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Villa Archa — вилла над Чарваком (концепт)</title>
+<meta name="description" content="Пройдитесь по вилле Archa в предгорьях Чимгана: от тропы между можжевельниками до бассейна над Чарваком. Тяните солнце — свет меняется от полудня до заката.">
+<meta property="og:title" content="Villa Archa — вилла над Чарваком (концепт)">
+<meta property="og:description" content="A walkable villa site: from the juniper path to the pool above Charvak lake. Drag the sun from noon to sunset.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/villa-archa-concept/promo/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23efe7da'/%3E%3Cpath d='M16 5 7 26h4l5-12 5 12h4z' fill='%23523a28'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@200..700&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=1">
+</head>
+<body>
+<a class="skip" href="#numbers" data-i="skip"></a>
+
+<header class="top">
+  <a class="brand" href="#walk" aria-label="Villa Archa">VILLA ARCHA</a>
+  <nav aria-label="Main">
+    <a href="#walk" data-i="navWalk"></a>
+    <a href="#numbers" data-i="navNum"></a>
+    <a href="#gallery" data-i="navGal"></a>
+    <a href="#viewing" data-i="navView"></a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="ru">RU</button><button data-lang="uz">UZ</button><button data-lang="en">EN</button>
+  </div>
+  <div class="clock" aria-live="off"><i class="clock-dot"></i><span id="clock">12:40</span></div>
+</header>
+
+<main>
+<section id="walk" class="walk" aria-label="Walk">
+  <div class="stage">
+    <div class="frames" id="frames"></div>
+    <div class="shade"></div>
+
+    <div class="intro" id="intro">
+      <p class="kicker" data-i="kicker"></p>
+      <h1 class="giant" id="giant" aria-label="Villa Archa"><span class="giant-sm" aria-hidden="true">Villa</span><span class="g-word" aria-hidden="true">Archa<span class="g-sh" id="g-sh">Archa</span></span></h1>
+      <p class="intro-l" data-i="introL"></p>
+      <div class="intro-row">
+        <a class="btn" href="#walk" id="walk-in"><span data-i="walkIn"></span> <span aria-hidden="true">↓</span></a>
+        <dl class="price"><dt data-i="priceT"></dt><dd>$ 1 480 000</dd></dl>
+      </div>
+    </div>
+
+    <div class="room" id="room" aria-live="polite">
+      <p class="room-n"><span id="room-i">01</span> / 07</p>
+      <h2 id="room-t"></h2>
+      <p id="room-d"></p>
+      <p class="room-a" id="room-a"></p>
+    </div>
+
+    <div class="sky" id="sky">
+      <svg class="sky-svg" id="sky-svg" aria-hidden="true"><path id="sky-arc" class="sky-arc"/><path id="sky-done" class="sky-done"/><line id="sky-hz" class="sky-hz"/></svg>
+      <div class="sun" id="sun"><i></i><span id="sun-time">12:40</span></div>
+      <input type="range" id="sun-range" min="760" max="1220" step="5" value="760" class="sr-only" data-i-aria="sunAria">
+      <p class="sky-hint" id="sky-hint" data-i="sunHint"></p>
+      <button id="sun-auto" class="sun-auto" hidden data-i="sunAuto"></button>
+    </div>
+
+    <div class="plan" id="plan-card">
+      <div class="plan-h"><span data-i="planT"></span><span class="plan-s" data-i="planS"></span></div>
+      <svg viewBox="0 0 310 232" id="plan" role="img" data-i-aria="planAria">
+        <defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#b9a58a" stroke-width="1"/></pattern></defs>
+        <g id="rooms"></g>
+        <path id="route" class="route" d=""/>
+        <path id="route-done" class="route-done" d=""/>
+        <circle id="me" r="5.5" class="me"/>
+        <circle id="me-h" r="12" class="me-h"/>
+        <g class="compass" transform="translate(292 212)"><path d="M0 -10 4 4 0 1 -4 4z"/><text y="14" text-anchor="middle">N</text></g>
+      </svg>
+    </div>
+
+    <div class="bar"><i id="bar"></i></div>
+  </div>
+</section>
+
+<section id="numbers" class="numbers">
+  <h2 data-i="numT"></h2>
+  <p class="lead" data-i="numL"></p>
+  <div class="dims" id="nums"></div>
+</section>
+
+<section id="gallery" class="gallery">
+  <h2 data-i="galT"></h2>
+  <p class="lead" data-i="galL"></p>
+  <div class="cmp" id="cmp">
+    <img id="cmp-day" alt="" width="1536" height="1024">
+    <div class="cmp-dusk" id="cmp-dusk-wrap"><img id="cmp-dusk" alt="" width="1536" height="1024"></div>
+    <div class="cmp-line" id="cmp-line"><span aria-hidden="true">‹ ›</span></div>
+    <input type="range" min="0" max="100" value="50" id="cmp-range" data-i-aria="cmpAria">
+    <span class="cmp-tag l">13:00</span><span class="cmp-tag r">20:15</span>
+  </div>
+  <div class="thumbs" id="thumbs" role="tablist" data-i-aria="thumbsAria"></div>
+</section>
+
+<section id="place" class="place">
+  <div class="place-copy">
+    <h2 data-i="placeT"></h2>
+    <p class="lead" data-i="placeL"></p>
+    <ul class="route-list" id="route-list"></ul>
+  </div>
+  <svg viewBox="0 -40 420 340" class="place-map" role="img" data-i-aria="mapAria">
+    <path d="M30 250 C 120 240 170 200 230 170 S 330 110 370 70" class="pm-road"/>
+    <path d="M300 60 C 330 40 380 45 400 70 C 395 95 350 110 320 100 C 300 92 290 75 300 60z" class="pm-lake"/>
+    <path d="M232 22 l18 -30 16 22 14 -24 20 30 12 -16 26 30" class="pm-mnt"/>
+    <circle cx="30" cy="250" r="6" class="pm-city"/><text x="44" y="268" class="pm-t" data-i="mapCity"></text>
+    <circle cx="370" cy="70" r="7" class="pm-home"/><text x="300" y="128" class="pm-t" data-i="mapLake"></text>
+    <text x="352" y="56" class="pm-t b">Villa Archa</text>
+  </svg>
+</section>
+
+<section id="viewing" class="viewing">
+  <div class="v-copy">
+    <h2 data-i="viewT"></h2>
+    <p class="lead" data-i="viewL"></p>
+    <dl class="price big"><dt data-i="priceT"></dt><dd>$ 1 480 000</dd></dl>
+  </div>
+  <form class="v-form" id="v-form" novalidate>
+    <fieldset><legend data-i="vDay"></legend><div class="chips" id="v-days"></div></fieldset>
+    <fieldset><legend data-i="vTime"></legend><div class="chips" id="v-times"></div></fieldset>
+    <label class="field"><span data-i="vName"></span><input id="v-name" autocomplete="name" required></label>
+    <button class="btn dark" type="submit" data-i="vSend"></button>
+    <p class="v-note" data-i="vNote"></p>
+    <p class="v-ok" id="v-ok" role="status" hidden></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p data-i="foot1"></p>
+  <p data-i="foot2"></p>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
